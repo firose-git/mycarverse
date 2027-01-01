@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "title": "Personal Car Driving Simulator",
+  "description": "Drive three tuned personal vehicles across Sivaganga town, Western Ghats hill roads, and red-earth off-road trails. A locally saved, offline-ready Tamil Nadu driving simulator.",
+  "defaultCaptions": {
+    "x": "Take the wheel in Personal Car Driving Simulator: explore Sivaganga, climb the Western Ghats, and tackle red-earth trails.",
+    "facebook": "Explore Tamil Nadu in Personal Car Driving Simulator — three tuned vehicles, scenic routes, and hands-on driving.",
+    "reddit": "I built Personal Car Driving Simulator, a browser-playable 3D driving game set across Sivaganga, the Western Ghats, and red-earth trails.",
+    "discord": "Personal Car Driving Simulator — explore Tamil Nadu's roads in a playable 3D driving game."
+  },
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon.png"
+  }
+}
