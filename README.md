@@ -14,7 +14,6 @@
 </p>
 
 ---
-
 ## 🎬 Game Demo
 
 <p align="center">
@@ -27,8 +26,13 @@
   </a>
 </p>
 
-> The demo video is included in this repository as `demo video for game dev.mp4`. Open the video link to view the gameplay demonstration.
+> **📢 Demo Video Notice**
+>
+> Apologies, the demo video is currently large in size, so GitHub may not display it directly. I’ll upload an optimised version soon.
+>
+> If you would like to watch the demo urgently, please contact me at **[mohamedfirose2312@gmail.com](mailto:mohamedfirose2312@gmail.com)**. I’ll be happy to share the video with you directly.
 
+---
 ---
 
 ## 🌍 About the Project
