@@ -19,7 +19,11 @@
 
 <p align="center">
   <a href="./demo%20video%20for%20game%20dev.mp4">
-    ▶ Watch the MyCarVerse Demo Video
+    <img
+      src="https://img.shields.io/badge/▶_WATCH_DEMO-00C853?style=for-the-badge&logoColor=white"
+      alt="Watch MyCarVerse Demo"
+      height="55"
+    />
   </a>
 </p>
 
