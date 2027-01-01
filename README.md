@@ -18,7 +18,7 @@
 ## 🎬 Game Demo
 
 <p align="center">
-  <a href="demo video for game dev.mp4">
+  <a href="demo_video">
     <img
       src="https://img.shields.io/badge/▶_WATCH_MY_CARVERSE_DEMO-00C853?style=for-the-badge"
       alt="Watch MyCarVerse Demo"
