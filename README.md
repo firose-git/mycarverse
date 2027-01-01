@@ -17,13 +17,14 @@
 
 ## 🎬 Game Demo
 
-Experience the driving simulator in action.
-
-<p align="center">
-  <a href="./demo%20video%20for%20game%20dev.mp4">
-    **▶ Watch the MyCarVerse Demo Video**
-  </a>
-</p>
+<div align="center">
+  <video src="./demo%20video%20for%20game%20dev.mp4"
+         width="850"
+         controls
+         preload="metadata">
+    Your browser does not support embedded videos.
+  </video>
+</div>
 
 > The demo video is included in this repository as `demo video for game dev.mp4`. Open the video link to view the gameplay demonstration.
 
